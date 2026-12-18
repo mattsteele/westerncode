@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
+import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SkipLink } from "@/components/skip-link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -38,6 +39,7 @@ export default function RootLayout({
 				<SkipLink />
 				<SiteHeader />
 				<main id="main">{children}</main>
+				<SiteFooter />
 			</body>
 		</html>
 	);
