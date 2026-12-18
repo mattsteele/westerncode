@@ -24,11 +24,16 @@ test("every email link goes to the studio address", async ({ page }) => {
 	}
 });
 
-test("How it's built jumps to its section", async ({ page }) => {
+test("How it's built jumps to its section on every click", async ({ page }) => {
 	await page.goto("/");
-	await page.getByRole("link", { name: "How it's built" }).click();
-	await expect(page).toHaveURL(/#how$/);
-	await expect(
-		page.getByRole("heading", { name: "AI speed, human standards" }),
-	).toBeInViewport();
+	const link = page.getByRole("link", { name: "How it's built" });
+	const heading = page.getByRole("heading", {
+		name: "AI speed, human standards",
+	});
+	for (let click = 0; click < 2; click++) {
+		await page.evaluate(() => window.scrollTo(0, 0));
+		await link.click();
+		await expect(page).toHaveURL(/#how$/);
+		await expect(heading).toBeInViewport();
+	}
 });

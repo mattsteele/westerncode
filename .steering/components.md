@@ -24,6 +24,7 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 
 ## Contact band
 
+- `ButtonLink` and `TextLink` use Next.js `Link` only for other pages on the site. Same-page (`#section`), email, outside and download links are plain `<a>`, so `#section` scrolls on every click.
 - The root layout adds the contact band (`src/components/contact-band.tsx`) after `<main>`. Western Code's own: one email button, and no line about availability.
 
 ## Home page
