@@ -20,7 +20,7 @@ const RULES = [
 	},
 	{
 		title: "Reviewed",
-		text: "AI does the work. An engineer signs off on every release.",
+		text: "AI and an engineer build it together. The engineer signs off on every release.",
 	},
 ];
 
