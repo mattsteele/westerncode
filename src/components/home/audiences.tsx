@@ -3,7 +3,7 @@ import { SectionHeading } from "@/components/section-heading";
 
 const AUDIENCES = [
 	{
-		title: "Enterprise companies",
+		title: "Enterprise",
 		text: "Design system sites, internal tools and the AI rules that keep them consistent.",
 	},
 	{
