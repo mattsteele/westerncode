@@ -8,7 +8,7 @@ const AUDIENCES = [
 	},
 	{
 		title: "Agencies",
-		text: "[AGENCIES: one line on what Western Code builds for them]",
+		text: "Your designs, built to match: accessible, fast and easy to hand off.",
 	},
 ];
 
