@@ -23,6 +23,8 @@ The code source is `src/app/globals.css`, the only file where raw values are all
 | `--navy-800`  | `#1a244f` | the logo's navy: ladder step 4, light                     |
 | `--navy-900`  | `#0d1538` | ladder step 4, dark                                       |
 
+- `--color-accent-logo` and `--color-accent-logo-ink` are the logo's two colors. The ink is navy in light and turns light in dark, where navy would disappear.
+
 - Need a value that isn't a token? Propose a token to Matt first.
 
 ## Color

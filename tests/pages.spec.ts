@@ -69,7 +69,7 @@ test("the logo link names the site in both themes", async ({ page }) => {
 		await page.emulateMedia({ colorScheme });
 		await page.goto("/");
 		await expect(
-			page.getByRole("link", { name: "Western Code home" }),
+			page.getByRole("link", { name: "westerncode home" }),
 		).toBeVisible();
 	}
 });

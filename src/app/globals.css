@@ -65,6 +65,11 @@
 	--color-accent-text-hover: light-dark(var(--steel-700), var(--steel-300));
 	--color-accent-fill: light-dark(var(--steel-700), var(--steel-500));
 	--color-on-accent: var(--white);
+	/* Western Code only */
+	/* The logo's two colors; the navy turns light in dark. */
+	--color-accent-logo: light-dark(var(--steel-500), var(--steel-400));
+	--color-accent-logo-ink: light-dark(var(--navy-800), var(--slate-200));
+	/* End Western Code only */
 
 	/* Darker in dark: a lighter fill drops the label below 4.5:1. */
 	--color-hover-on-accent: light-dark(

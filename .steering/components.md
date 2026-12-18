@@ -18,7 +18,7 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 
 ## Theme
 
-- Colors switch by themselves, because each token holds both values. Use the `dark:` variant only when something other than a color changes, such as the logo.
+- Colors switch by themselves, because each token holds both values. Use the `dark:` variant only when something other than a color changes, such as an icon.
 - The visitor's choice is a `light` or `dark` class on `<html>`, stored in `localStorage` under `theme`. Without a choice, or without JavaScript, the system setting decides. The code is in `src/lib/theme.ts`.
 - The toggle is 44 px, and its name says what it will do: "Switch to dark theme".
 
@@ -33,7 +33,9 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 
 ## Logo
 
-- `src/assets/svgs/`: one file per theme. The header shows the one for the current theme; both are named "Western Code home".
+- `src/components/logo.tsx`: the W is four equal slashes on a 48 by 40 grid, the navy one rising above the rest. It is drawn in code with the logo tokens, so it follows the theme and needs no file per theme.
+- The name beside it is live Geist Mono text, "westerncode", like mattsteele.dev's header. The link reads "westerncode home".
+- Flat: no shadows or gradients.
 
 ## Icons
 
