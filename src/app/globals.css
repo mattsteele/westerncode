@@ -77,8 +77,9 @@
 	--color-focus-ring-inverse: var(--white);
 
 	--color-ladder-1: var(--steel-500);
-	--color-ladder-2: var(--steel-700);
-	--color-ladder-3: light-dark(var(--navy-800), var(--navy-900));
+	--color-ladder-2: var(--steel-600);
+	--color-ladder-3: var(--steel-700);
+	--color-ladder-4: light-dark(var(--navy-800), var(--navy-900));
 	--color-on-ladder: var(--white);
 	--color-ladder-bar: rgb(255 255 255 / 0.55);
 

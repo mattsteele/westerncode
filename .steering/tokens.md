@@ -17,10 +17,10 @@ The code source is `src/app/globals.css`, the only file where raw values are all
 | `--steel-300` | `#a2bbcd` | accent text on hover, dark                                |
 | `--steel-400` | `#8baac0` | accent text and focus ring, dark                          |
 | `--steel-500` | `#507894` | the logo's blue: button fill in dark, ladder step 1       |
-| `--steel-600` | `#406177` | accent text and focus ring, light                         |
-| `--steel-700` | `#324b5d` | button fill in light, accent text on hover, ladder step 2 |
-| `--navy-800`  | `#1a244f` | the logo's navy: ladder step 3, light                     |
-| `--navy-900`  | `#0d1538` | ladder step 3, dark                                       |
+| `--steel-600` | `#406177` | accent text and focus ring, light; ladder step 2          |
+| `--steel-700` | `#324b5d` | button fill in light, accent text on hover, ladder step 3 |
+| `--navy-800`  | `#1a244f` | the logo's navy: ladder step 4, light                     |
+| `--navy-900`  | `#0d1538` | ladder step 4, dark                                       |
 
 - Need a value that isn't a token? Propose a token to Matt first.
 

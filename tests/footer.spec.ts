@@ -5,6 +5,7 @@ const STEPS = [
 	["mattsteele.dev", "https://mattsteele.dev"],
 	["GitHub", "https://github.com/mattsteele"],
 	["LinkedIn", "https://www.linkedin.com/in/mattsteeledev"],
+	["Email", "mailto:mattsteele@outlook.com"],
 ] as const;
 
 test("the ladder has its steps in order", async ({ page }) => {
