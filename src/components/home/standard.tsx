@@ -4,23 +4,23 @@ import { SectionHeading } from "@/components/section-heading";
 import { TextLink } from "@/components/text-link";
 import { MATTSTEELE_URL } from "@/lib/site";
 
-/** Taken from the North Star rules both sites share. */
+/** Taken from North Star rules 1, 4, 7 and 8, which both sites share. */
 const RULES = [
 	{
-		title: "Accessibility first",
-		text: "Works by keyboard and screen reader, and meets WCAG 2.2 AA.",
+		title: "Accessible",
+		text: "Meets WCAG 2.2 AA, tested by keyboard and screen reader.",
 	},
 	{
-		title: "Both themes, every time",
-		text: "Every page works in light and dark.",
+		title: "Fast",
+		text: "Built to score 100 in Lighthouse, on phones and desktop.",
 	},
 	{
-		title: "Fast by default",
-		text: "Every page aims for 100 in Lighthouse, on phones and desktop.",
+		title: "Documented",
+		text: "Docs ship with every change, so the work is easy to hand off.",
 	},
 	{
-		title: "A person approves the release",
-		text: "AI drafts and checks. A person reviews and releases.",
+		title: "Reviewed",
+		text: "AI drafts and checks. A person approves every release.",
 	},
 ];
 
