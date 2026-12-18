@@ -1,2 +1,4 @@
-# Redirect www to non-www
-https://www.westerncode.com/* https://westerncode.com/:splat 301!
+# www to the apex can't go here: Cloudflare Pages only allows paths.
+# It needs a redirect rule in the Cloudflare dashboard.
+
+# Missing trailing slashes need no rule: Cloudflare Pages adds them.
