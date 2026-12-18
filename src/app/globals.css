@@ -321,6 +321,23 @@
 		outline-offset: 2px;
 	}
 
+	/* Western Code only */
+	/* The hero slashes drift apart as the hero scrolls away. */
+	@supports (animation-timeline: view()) {
+		.slash-drift {
+			animation: slash-drift linear both;
+			animation-timeline: view();
+			animation-range: exit;
+		}
+	}
+
+	@keyframes slash-drift {
+		to {
+			transform: translateY(calc(var(--step, 0) * -1rem));
+		}
+	}
+	/* End Western Code only */
+
 	@media (prefers-reduced-motion: reduce) {
 		*,
 		::before,

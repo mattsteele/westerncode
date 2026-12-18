@@ -29,6 +29,7 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 ## Home page
 
 - Its sections are in `src/components/home/`, and `page.tsx` lists them in order: hero, who it's for, how it's built.
+- The hero's slashes (`slashes.tsx`) repeat the logo's strokes, stepping up in the ladder colors. They are decoration, hidden from screen readers and from phones. Where the browser supports scroll-driven animation they drift apart as the hero scrolls away; with reduced motion they stay still.
 - "How it's built" takes its four rules from the North Star both sites share. If those rules change, change the cards too.
 
 ## Logo

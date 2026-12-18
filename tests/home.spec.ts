@@ -8,6 +8,13 @@ test("the studio page has its sections in order", async ({ page }) => {
 	expect(headings).toBe("H1 H2 H3 H3 H2 H3 H3 H3 H3 H2");
 });
 
+test("the hero slashes are decoration only", async ({ page }) => {
+	await page.goto("/");
+	await expect(
+		page.locator("main section").first().locator("svg"),
+	).toHaveAttribute("aria-hidden", "true");
+});
+
 test("every email link goes to the studio address", async ({ page }) => {
 	await page.goto("/");
 	for (const name of ["Get in touch", "Email"]) {
