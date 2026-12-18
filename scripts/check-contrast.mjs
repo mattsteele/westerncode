@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 const TEXT = 4.5;
 const NON_TEXT = 3;
 const GROUNDS = ["bg", "surface"];
-const LADDER = [1, 2, 3, 4, 5, 6].map((step) => `ladder-${step}`);
+const LADDER = [1, 2, 3].map((step) => `ladder-${step}`);
 
 // [foreground tokens, background tokens, minimum ratio]
 // "a + b" is the see-through color b on top of a.

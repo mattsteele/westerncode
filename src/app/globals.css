@@ -31,11 +31,13 @@
 	--slate-800: #1e293b;
 	--slate-900: #0f172a;
 	--slate-950: #020617;
-	--rose-300: #fda4af;
-	--rose-400: #fb7185;
-	--rose-600: #e11d48;
-	--rose-700: #be123c;
-	--rose-800: #9f1239;
+	--steel-300: #a2bbcd;
+	--steel-400: #8baac0;
+	--steel-500: #507894;
+	--steel-600: #406177;
+	--steel-700: #324b5d;
+	--navy-800: #1a244f;
+	--navy-900: #0d1538;
 }
 
 /* "initial" removes Tailwind's defaults, so only these tokens make classes. */
@@ -59,9 +61,9 @@
 	--color-text-muted: light-dark(var(--slate-600), var(--slate-400));
 	--color-on-inverse: var(--slate-200);
 
-	--color-accent-text: light-dark(var(--rose-700), var(--rose-400));
-	--color-accent-text-hover: light-dark(var(--rose-800), var(--rose-300));
-	--color-accent-fill: light-dark(var(--rose-700), var(--rose-600));
+	--color-accent-text: light-dark(var(--steel-600), var(--steel-400));
+	--color-accent-text-hover: light-dark(var(--steel-700), var(--steel-300));
+	--color-accent-fill: light-dark(var(--steel-700), var(--steel-500));
 	--color-on-accent: var(--white);
 
 	/* Darker in dark: a lighter fill drops the label below 4.5:1. */
@@ -71,15 +73,12 @@
 	);
 	--color-hover-on-bg: rgb(148 163 184 / 0.2);
 
-	--color-focus-ring: light-dark(var(--rose-700), var(--rose-400));
+	--color-focus-ring: light-dark(var(--steel-600), var(--steel-400));
 	--color-focus-ring-inverse: var(--white);
 
-	--color-ladder-1: var(--rose-600);
-	--color-ladder-2: var(--rose-700);
-	--color-ladder-3: var(--slate-500);
-	--color-ladder-4: var(--slate-600);
-	--color-ladder-5: light-dark(var(--slate-700), var(--slate-900));
-	--color-ladder-6: light-dark(var(--slate-800), var(--slate-950));
+	--color-ladder-1: var(--steel-500);
+	--color-ladder-2: var(--steel-700);
+	--color-ladder-3: light-dark(var(--navy-800), var(--navy-900));
 	--color-on-ladder: var(--white);
 	--color-ladder-bar: rgb(255 255 255 / 0.55);
 
@@ -265,7 +264,7 @@
 	}
 }
 
-/* For the footer ladder and inverse areas, where the rose ring can't be seen. */
+/* For the footer ladder and inverse areas, where the accent ring can't be seen. */
 @utility focus-ring-inverse {
 	--focus-ring: var(--color-focus-ring-inverse);
 }

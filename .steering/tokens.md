@@ -8,6 +8,20 @@ The code source is `src/app/globals.css`, the only file where raw values are all
 - Colors get semantic names that switch per theme (`--color-bg`, `--color-text-muted`, `--color-accent-text`). Define both values at once: `light-dark(light, dark)`. Components use the semantic names only: no palette classes, no hex, no arbitrary values.
 - Shared tokens (type, space, radius, motion, the slate ramp, focus) change in mattsteele.dev first, then here.
 - Western Code's own tokens are its accent: steel blue and navy, from the logo. They replace rose. Everything else is shared.
+- `npm run check:sibling` compares the token file with mattsteele.dev's, leaving out Western Code's own tokens: the steel and navy palette, the accent, the focus ring and the ladder. It also compares the mirrored components, configs, versions and North Star rules. It runs where both repositories sit side by side and skips elsewhere.
+
+## The accent
+
+| Token         | Value     | Used for                                                  |
+| ------------- | --------- | --------------------------------------------------------- |
+| `--steel-300` | `#a2bbcd` | accent text on hover, dark                                |
+| `--steel-400` | `#8baac0` | accent text and focus ring, dark                          |
+| `--steel-500` | `#507894` | the logo's blue: button fill in dark, ladder step 1       |
+| `--steel-600` | `#406177` | accent text and focus ring, light                         |
+| `--steel-700` | `#324b5d` | button fill in light, accent text on hover, ladder step 2 |
+| `--navy-800`  | `#1a244f` | the logo's navy: ladder step 3, light                     |
+| `--navy-900`  | `#0d1538` | ladder step 3, dark                                       |
+
 - Need a value that isn't a token? Propose a token to Matt first.
 
 ## Color
