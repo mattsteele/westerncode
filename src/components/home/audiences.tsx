@@ -16,7 +16,7 @@ export function Audiences() {
 	return (
 		<section className="border-t border-border md:border-t-0">
 			<Container className="flex flex-col gap-content pt-14 md:pt-16">
-				<SectionHeading label="audience" title="Who it's for" />
+				<SectionHeading label="audience" title="Who Western Code helps" />
 				<ul className="grid gap-grid md:grid-cols-2">
 					{AUDIENCES.map(({ title, text }) => (
 						<li
