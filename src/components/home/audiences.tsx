@@ -3,12 +3,12 @@ import { SectionHeading } from "@/components/section-heading";
 
 const AUDIENCES = [
 	{
-		title: "Enterprise",
-		text: "Design system sites, internal tools and the AI rules that keep them consistent.",
-	},
-	{
 		title: "Agencies",
 		text: "Your designs, built to match: accessible, fast and easy to hand off.",
+	},
+	{
+		title: "Enterprise",
+		text: "Design system sites, internal tools and the AI rules that keep them consistent.",
 	},
 ];
 
