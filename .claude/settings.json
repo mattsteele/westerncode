@@ -18,6 +18,33 @@
     ],
     "additionalDirectories": [
       "/Users/mattsteele/Projects/mattsteele"
+    ],
+    "deny": [
+      "Bash(git merge)",
+      "Bash(git merge *)",
+      "Bash(git rebase)",
+      "Bash(git rebase *)",
+      "Bash(git tag)",
+      "Bash(git tag *)"
     ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-before-commit.mjs\"",
+            "timeout": 300,
+            "onFailure": "block",
+            "statusMessage": "Checking before commit"
+          }
+        ]
+      }
+    ]
+  },
+  "attribution": {
+    "commit": ""
   }
 }
