@@ -43,13 +43,13 @@ GitHub Actions runs `npm run check` and `npm test` on every push. When you updat
 
 ## Git
 
-- Until launch, commit directly to `v2`. No task branches or pull requests.
-- Never commit to `main`: it serves the live site until launch.
+- Commit directly to `main`. No other branches, task branches or pull requests (Matt, 2026-12-17).
+- `main` is the live site: every push to it goes live. Run `npm run check` and `npm test` before asking Matt to push.
 - One change per commit, in Conventional Commits style: `type(scope): Short, terse message`.
   - Type is usually `feat`, `fix` or `chore`. Other conventional types (`docs`, `refactor`, `style`, `test`, `perf`, `build`, `ci`, `revert`) are fine when they fit better.
   - The scope is required. The message starts with a capital letter, has no period, and the whole line is 72 characters at most.
   - Keep the message short and terse: a few words that name the change, never why or how.
   - Subject line only. Never a commit body, and no trailers such as `Co-Authored-By`.
-- Agents commit, and push `v2` only when Matt asks for that push. Never push another branch, and never force-push. Matt merges, tags and releases.
-- After a push, check that GitHub Actions passed and the preview works.
+- Agents commit, and push `main` only when Matt asks for that push, because that push is the release. Never create or push another branch, and never force-push. Matt tags releases.
+- After a push, check that GitHub Actions passed and westerncode.com works.
 - Never touch `archive/*` branches.

@@ -18,7 +18,7 @@ Report what was checked and what wasn't. Never call something done that wasn't t
 ## Versions
 
 - The version lives in `package.json`. Version 2 starts at `2.0.0-alpha.1`. Semantic versioning: minor for new features or sections, patch for fixes, major for a redesign.
-- Matt reviews in both themes, tags and releases. At launch, `v2` merges into `main`.
+- Matt reviews in both themes, tags and releases. Version 2 launched from `v2` on 2026-12-17; since then every change is committed to `main`, and a push to `main` is a release.
 
 ## Hosting
 
