@@ -2,7 +2,9 @@
 
 My [studio site](https://westerncode.com/), built with [Next.js](https://nextjs.org/) and [Tailwind CSS](https://tailwindcss.com/). Exported as static files and hosted on [Cloudflare Pages](https://pages.cloudflare.com/).
 
-Its sibling is [mattsteele.dev](https://github.com/mattsteele/mattsteele), the source of truth for the shared stack, tokens and rules. The two are cousins, not twins: Western Code has its own accent and copy, and is where new ideas are tried first.
+[![Check status](https://github.com/mattsteele/westerncode/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/mattsteele/westerncode/actions/workflows/check.yml) [![Built with Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/) [![Styled with Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/) [![Hosted on Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://pages.cloudflare.com/)
+
+Its sibling is [mattsteele.dev](https://mattsteele.dev), the source of truth for the shared stack, tokens and rules. The two are cousins, not twins: Western Code has its own accent and copy, and is where new ideas are tried first.
 
 ## Commands
 
