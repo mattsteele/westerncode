@@ -14,9 +14,7 @@ export function Hero() {
 					<h1 className="text-display text-text-strong">
 						Custom applications, built with modern technology.
 					</h1>
-					<p className="max-w-lead text-intro">
-						For enterprise companies and agencies.
-					</p>
+					<p className="max-w-lead text-intro">For agencies and enterprise.</p>
 					<div className="flex flex-col gap-3 pt-1 sm:flex-row md:pt-2">
 						<ButtonLink variant="primary" href={`mailto:${EMAIL}`}>
 							Get in touch
