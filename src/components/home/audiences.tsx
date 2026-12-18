@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/section-heading";
 const AUDIENCES = [
 	{
 		title: "Enterprise companies",
-		text: "[ENTERPRISE: one line on what Western Code builds for them]",
+		text: "Design system sites, internal tools and the AI rules that keep them consistent.",
 	},
 	{
 		title: "Agencies",
