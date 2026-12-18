@@ -22,6 +22,15 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 - The visitor's choice is a `light` or `dark` class on `<html>`, stored in `localStorage` under `theme`. Without a choice, or without JavaScript, the system setting decides. The code is in `src/lib/theme.ts`.
 - The toggle is 44 px, and its name says what it will do: "Switch to dark theme".
 
+## Contact band
+
+- The root layout adds the contact band (`src/components/contact-band.tsx`) after `<main>`. Western Code's own: one email button, and no line about availability.
+
+## Home page
+
+- Its sections are in `src/components/home/`, and `page.tsx` lists them in order: hero, who it's for, how it's built.
+- "How it's built" takes its four rules from the North Star both sites share. If those rules change, change the cards too.
+
 ## Logo
 
 - `src/assets/svgs/`: one file per theme. The header shows the one for the current theme; both are named "Western Code home".

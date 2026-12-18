@@ -1,0 +1,34 @@
+import { Container } from "@/components/container";
+import { SectionHeading } from "@/components/section-heading";
+
+const AUDIENCES = [
+	{
+		title: "Enterprise companies",
+		text: "[ENTERPRISE: one line on what Western Code builds for them]",
+	},
+	{
+		title: "Agencies",
+		text: "[AGENCIES: one line on what Western Code builds for them]",
+	},
+];
+
+export function Audiences() {
+	return (
+		<section className="border-t border-border md:border-t-0">
+			<Container className="flex flex-col gap-content pt-14 md:pt-16">
+				<SectionHeading label="audience" title="Who it's for" />
+				<ul className="grid gap-grid md:grid-cols-2">
+					{AUDIENCES.map(({ title, text }) => (
+						<li
+							key={title}
+							className="flex flex-col gap-card-gap rounded-lg border border-border bg-surface p-card"
+						>
+							<h3 className="text-h3 text-text-strong">{title}</h3>
+							<p className="text-ui text-text-secondary">{text}</p>
+						</li>
+					))}
+				</ul>
+			</Container>
+		</section>
+	);
+}
