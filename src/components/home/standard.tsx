@@ -28,7 +28,10 @@ export function Standard() {
 	return (
 		<section id="how" className="scroll-mt-section">
 			<Container className="flex flex-col gap-content py-section">
-				<SectionHeading label="how it's built" title="AI, held to clear rules">
+				<SectionHeading
+					label="how it's built"
+					title="AI speed, human standards"
+				>
 					AI agents do much of the building, inside written rules that every
 					change has to pass.
 				</SectionHeading>

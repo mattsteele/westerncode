@@ -29,6 +29,6 @@ test("How it's built jumps to its section", async ({ page }) => {
 	await page.getByRole("link", { name: "How it's built" }).click();
 	await expect(page).toHaveURL(/#how$/);
 	await expect(
-		page.getByRole("heading", { name: "AI, held to clear rules" }),
+		page.getByRole("heading", { name: "AI speed, human standards" }),
 	).toBeInViewport();
 });
