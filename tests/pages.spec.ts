@@ -64,6 +64,15 @@ for (const { name, path, status } of PAGES) {
 	}
 }
 
+test("the favicon is the tile", async ({ page, request }) => {
+	await page.goto("/");
+	const href = await page
+		.locator('link[rel="icon"][type="image/svg+xml"]')
+		.getAttribute("href");
+	expect(href).toBe("/favicon/icon.svg");
+	expect((await request.get("/favicon/icon.svg")).ok()).toBe(true);
+});
+
 test("the logo link names the site in both themes", async ({ page }) => {
 	for (const colorScheme of THEMES) {
 		await page.emulateMedia({ colorScheme });

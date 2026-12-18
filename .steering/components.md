@@ -37,6 +37,7 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 - `src/components/logo.tsx`: the W is four equal slashes on a 48 by 40 grid, the navy one rising above the rest. It is drawn in code with the logo tokens, so it follows the theme and needs no file per theme.
 - The name beside it is live Geist Mono text, "westerncode", like mattsteele.dev's header. The link reads "westerncode home".
 - Flat: no shadows or gradients.
+- The favicon (`public/favicon/`) is the W in white on a navy tile, with the rising slash in light steel, so it stays readable at 16 px. `icon.svg` is the source; the PNGs and `favicon.ico` are made from it. The Apple icon is a full square, because iOS rounds the corners itself.
 
 ## Icons
 
