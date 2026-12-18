@@ -1,0 +1,31 @@
+# Components
+
+Shared components are mirrored from mattsteele.dev (`src/components/`). Change them there first, then copy them here. A component only Western Code needs lives here alone.
+
+## Every page has
+
+- A skip link to `#main`, and one `<main id="main">`. The root layout adds both, so pages never do.
+- One `h1`, with headings in order.
+- The header with the logo and the theme toggle.
+
+## Every component
+
+- Uses the right HTML element first. ARIA only fills what HTML can't do.
+- Works by keyboard alone, with a visible 2 px focus ring at a 2 px offset.
+- Has an accessible name. Icon-only controls are real buttons with a label.
+- Works in both themes, at desktop width and at 390 px.
+- Stays a server component unless it needs the browser.
+
+## Theme
+
+- Colors switch by themselves, because each token holds both values. Use the `dark:` variant only when something other than a color changes, such as the logo.
+- The visitor's choice is a `light` or `dark` class on `<html>`, stored in `localStorage` under `theme`. Without a choice, or without JavaScript, the system setting decides. The code is in `src/lib/theme.ts`.
+- The toggle is 44 px, and its name says what it will do: "Switch to dark theme".
+
+## Logo
+
+- `src/assets/svgs/`: one file per theme. The header shows the one for the current theme; both are named "Western Code home".
+
+## Icons
+
+- Every icon is in `src/lib/icons.ts`, with the same rules as mattsteele.dev. Show one with `<Icon name="moon" />`.
