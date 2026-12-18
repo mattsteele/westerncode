@@ -1,8 +1,5 @@
 import { Container } from "@/components/container";
-import { ExternalArrow } from "@/components/external-arrow";
 import { SectionHeading } from "@/components/section-heading";
-import { TextLink } from "@/components/text-link";
-import { MATTSTEELE_URL } from "@/lib/site";
 
 /** Taken from North Star rules 1, 4, 7 and 8, which both sites share. */
 const RULES = [
@@ -49,12 +46,6 @@ export function Standard() {
 						</li>
 					))}
 				</ol>
-				<p>
-					<TextLink href={`${MATTSTEELE_URL}/system/agents/`}>
-						Read the rules on mattsteele.dev
-						<ExternalArrow />
-					</TextLink>
-				</p>
 			</Container>
 		</section>
 	);
