@@ -12,7 +12,7 @@ export function Hero() {
 						~/westerncode
 					</p>
 					<h1 className="text-display text-text-strong">
-						Custom applications, built with AI from the start.
+						Custom applications, built with modern technology.
 					</h1>
 					<p className="max-w-lead text-intro">
 						For enterprise companies and agencies.

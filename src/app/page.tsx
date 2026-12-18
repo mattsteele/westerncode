@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
 	description:
-		"Custom applications, built with AI from the start, for enterprise companies and agencies.",
+		"Custom applications, built with modern technology, for enterprise companies and agencies.",
 	path: "/",
 });
 
