@@ -16,6 +16,7 @@ const SAME_FILES = [
 	"tsconfig.json",
 	"scripts/check-placeholders.mjs",
 	"scripts/check-tokens.mjs",
+	"scripts/lib/open-built-page.mjs",
 	"src/components/button-link.tsx",
 	"src/components/container.tsx",
 	"src/components/external-arrow.tsx",

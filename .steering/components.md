@@ -39,6 +39,7 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 - The name beside it is live Geist Mono text, "westerncode", like mattsteele.dev's header. The link reads "westerncode home".
 - Flat: no shadows or gradients.
 - The favicon (`public/favicon/`) is the W in white on a steel tile, with the rising slash in navy. Steel stays visible in dark browser tabs, where navy disappeared. mattsteele.dev's rose tile is its cousin. `icon.svg` is the source; the PNGs and `favicon.ico` are made from it. The Apple icon is a full square, because iOS rounds the corners itself.
+- The share image is `src/assets/share.png`: the mark, the name, the headline and the four ladder steps, in the dark theme. `npm run share:image` makes it again from the built site's fonts and colors, so run `npm run build` first. mattsteele.dev's share image is its cousin.
 
 ## Icons
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import shareImage from "@/assets/share.png";
 import { SITE_NAME } from "@/lib/site";
 
 type PageInfo = {
@@ -9,7 +10,7 @@ type PageInfo = {
 	path: string;
 };
 
-/** The title, description and address of a page. */
+/** The title, description, address and share preview of a page. */
 export function pageMetadata({ title, description, path }: PageInfo): Metadata {
 	const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
 
@@ -23,6 +24,13 @@ export function pageMetadata({ title, description, path }: PageInfo): Metadata {
 			title: fullTitle,
 			description,
 			url: path,
+			images: {
+				url: shareImage.src,
+				width: shareImage.width,
+				height: shareImage.height,
+				alt: "The westerncode logo and name, above a ladder of steps from steel to navy",
+			},
 		},
+		twitter: { card: "summary_large_image" },
 	};
 }

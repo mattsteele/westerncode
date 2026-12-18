@@ -17,7 +17,8 @@
 		"test": "playwright test",
 		"lint": "eslint .",
 		"format": "prettier --write .",
-		"format:check": "prettier --check ."
+		"format:check": "prettier --check .",
+		"share:image": "node scripts/make-share-image.mjs"
 	},
 	"dependencies": {
 		"geist": "^1.10.0",

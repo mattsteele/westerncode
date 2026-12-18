@@ -73,6 +73,21 @@ test("the favicon is the tile", async ({ page, request }) => {
 	expect((await request.get("/favicon/icon.svg")).ok()).toBe(true);
 });
 
+test("pages have a share image", async ({ page, request }) => {
+	await page.goto("/");
+	const image = page.locator('meta[property="og:image"]');
+	const url = new URL((await image.getAttribute("content"))!);
+	expect((await request.get(url.pathname)).ok()).toBe(true);
+	await expect(page.locator('meta[property="og:image:width"]')).toHaveAttribute(
+		"content",
+		"1200",
+	);
+	await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute(
+		"content",
+		"summary_large_image",
+	);
+});
+
 test("the logo link names the site in both themes", async ({ page }) => {
 	for (const colorScheme of THEMES) {
 		await page.emulateMedia({ colorScheme });
