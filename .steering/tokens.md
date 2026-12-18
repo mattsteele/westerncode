@@ -9,6 +9,7 @@ The code source is `src/app/globals.css`, the only file where raw values are all
 - Shared tokens (type, space, radius, motion, the slate ramp, focus) change in mattsteele.dev first, then here.
 - Western Code's own tokens are its accent: steel blue and navy, from the logo. They replace rose. Everything else is shared.
 - `npm run check:sibling` compares the token file with mattsteele.dev's, leaving out Western Code's own tokens: the steel and navy palette, the accent, the focus ring and the ladder. It also compares the mirrored components, configs, versions and North Star rules. It runs where both repositories sit side by side and skips elsewhere.
+- CSS only Western Code needs, such as an experiment, goes between `/* Western Code only */` and `/* End Western Code only */` in the token file. The sibling check leaves those blocks out.
 
 ## The accent
 

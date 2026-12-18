@@ -49,11 +49,14 @@ for (const file of SAME_FILES) {
 	if (read(".", file) !== read(SIBLING, file)) problems.push(file);
 }
 
-// Everything in the token file but Western Code's own tokens.
+// Everything in the token file but Western Code's own tokens and blocks.
+const OWN_BLOCK =
+	/[ \t]*\/\* Western Code only \*\/[\s\S]*?\/\* End Western Code only \*\/\n?/g;
 const shared = (css) =>
 	css
+		.replace(OWN_BLOCK, "")
 		.split("\n")
-		.filter((line) => !OWN_TOKEN.test(line))
+		.filter((line) => line.trim() && !OWN_TOKEN.test(line))
 		.join("\n");
 const tokens = "src/app/globals.css";
 if (shared(read(".", tokens)) !== shared(read(SIBLING, tokens))) {
