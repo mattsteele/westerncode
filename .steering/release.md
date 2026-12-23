@@ -18,6 +18,7 @@ Report what was checked and what wasn't. Never call something done that wasn't t
 ## Versions
 
 - The version lives in `package.json`. Version 2 starts at `2.0.0-alpha.1`. Semantic versioning: minor for new features or sections, patch for fixes, major for a redesign.
+- Every release that changes the site bumps the version in its own commit, before the push: patch for fixes, minor for features. Package updates from the update workflow don't.
 - Matt reviews in both themes, tags and releases. Version 2 launched from `v2` on 2026-12-17; since then every change is committed to `main`, and a push to `main` is a release.
 
 ## Hosting
@@ -38,7 +39,7 @@ Report what was checked and what wasn't. Never call something done that wasn't t
 ## Analytics
 
 - Google Analytics 4 and Cloudflare Web Analytics, the same as mattsteele.dev (Matt, 2026-12-22). The GA4 ID comes from `NEXT_PUBLIC_GA_ID`, never hard-coded, and stays out of inline script text.
-- Google Analytics (`src/components/google-analytics.tsx`, copied from mattsteele.dev) loads last, and only when Cloudflare builds `main`. Local builds never load it. It adds about 160 KB per first visit.
+- Google Analytics (`src/components/google-analytics.tsx`, copied from mattsteele.dev) loads last, and only when Cloudflare builds `main`. Local builds never load it. It adds about 180 KB per first visit, and Cloudflare's script about 11 KB (measured live, 2026-12-22).
 - Moves between pages are counted by GA4's "Page changes based on browser history events" setting, which is on by default. Keep it on.
 - The security policy allows both services. Keep it that way.
 
