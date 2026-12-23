@@ -50,7 +50,8 @@ GitHub Actions runs `npm run check` and `npm test` on every push. The test jobs 
   - The scope is required. The message starts with a capital letter, has no period, and the whole line is 72 characters at most.
   - Keep the message short and terse: a few words that name the change, never why or how.
   - Subject line only. Never a commit body, and no trailers such as `Co-Authored-By`.
-- Agents commit, and push `main` only when Matt asks for that push, because that push is the release. Never create or push another branch, and never force-push. Matt tags releases.
+- Agents commit, and push `main` only when Matt asks for that push, because that push is the release. Never create or push another branch, and never force-push.
+- After a push Matt asked for, and once GitHub Actions passes, the agent tags that commit `v` plus the version in `package.json` (such as `v10.0.1`) and pushes the tag. Never move or delete a tag.
 - The update workflow is the one exception: it pushes package updates to `main` by itself once every check and test passes (see `.steering/release.md`).
 - After a push, check that GitHub Actions passed and westerncode.com works.
 - Never touch `archive/*` branches.

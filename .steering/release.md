@@ -19,7 +19,7 @@ Report what was checked and what wasn't. Never call something done that wasn't t
 
 - The version lives in `package.json`. Version 2 starts at `2.0.0-alpha.1`. Semantic versioning: minor for new features or sections, patch for fixes, major for a redesign.
 - Every release that changes the site bumps the version in its own commit, before the push: patch for fixes, minor for features. Package updates from the update workflow don't.
-- Matt reviews in both themes, tags and releases. Version 2 launched from `v2` on 2026-12-17; since then every change is committed to `main`, and a push to `main` is a release.
+- Matt reviews in both themes and approves each release by asking for the push. The agent then tags it (see `AGENTS.md`). Version 2 launched from `v2` on 2026-12-17; since then every change is committed to `main`, and a push to `main` is a release.
 
 ## Hosting
 
