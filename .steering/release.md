@@ -27,6 +27,13 @@ Report what was checked and what wasn't. Never call something done that wasn't t
 - `public/_redirects` takes paths on this site only. www to the apex and HTTP to HTTPS are redirect rules in the Cloudflare dashboard, which only Matt changes.
 - `public/_headers`: keep X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy, HSTS with preload and `frame-ancestors 'none'`. HTML is `max-age=0, must-revalidate`; hashed assets are `max-age=31536000, immutable`.
 
+## Package updates
+
+- `.github/workflows/update.yml` runs every Monday, or by hand from the Actions tab. It runs `scripts/update-packages.mjs`, then `npm run check` and `npm test` in every browser, and pushes `chore(deps): Update packages` to `main` only if all of them pass. That push deploys like any other (North Star rule 8 allows it).
+- The script keeps the holds by itself: TypeScript stays within the range `typescript-eslint` supports, and `@types/node` stays on the Node major version in `.nvmrc`. Each hold lifts by itself once the newer version is supported.
+- If a run fails, nothing is pushed and GitHub emails Matt. Fix the cause in its own commit; the next run picks up the updates.
+- Scheduled workflows only run from `main`. Node itself (`.nvmrc`) is updated by hand.
+
 ## Analytics
 
 - Cloudflare Web Analytics only. No Google Analytics: a deliberate difference from mattsteele.dev.

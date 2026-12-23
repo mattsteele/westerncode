@@ -39,7 +39,7 @@ npm run build           # static export to dist/, then the script hashes and a p
 npm test                # browser tests against the last build
 ```
 
-GitHub Actions runs `npm run check` and `npm test` on every push. When you update `@playwright/test`, change the image version in `.github/workflows/check.yml` to match.
+GitHub Actions runs `npm run check` and `npm test` on every push. The test jobs install the browsers that match `@playwright/test`, so the two never drift.
 
 ## Git
 
@@ -51,5 +51,6 @@ GitHub Actions runs `npm run check` and `npm test` on every push. When you updat
   - Keep the message short and terse: a few words that name the change, never why or how.
   - Subject line only. Never a commit body, and no trailers such as `Co-Authored-By`.
 - Agents commit, and push `main` only when Matt asks for that push, because that push is the release. Never create or push another branch, and never force-push. Matt tags releases.
+- The update workflow is the one exception: it pushes package updates to `main` by itself once every check and test passes (see `.steering/release.md`).
 - After a push, check that GitHub Actions passed and westerncode.com works.
 - Never touch `archive/*` branches.
