@@ -36,9 +36,12 @@ Report what was checked and what wasn't. Never call something done that wasn't t
 
 ## Analytics
 
-- Cloudflare Web Analytics only. No Google Analytics: a deliberate difference from mattsteele.dev.
+- Google Analytics 4 and Cloudflare Web Analytics, the same as mattsteele.dev (Matt, 2026-12-22). The GA4 ID comes from `NEXT_PUBLIC_GA_ID`, never hard-coded, and stays out of inline script text.
+- Google Analytics (`src/components/google-analytics.tsx`, copied from mattsteele.dev) loads last, and only when Cloudflare builds `main`. Local builds never load it. It adds about 160 KB per first visit.
+- Moves between pages are counted by GA4's "Page changes based on browser history events" setting, which is on by default. Keep it on.
+- The security policy allows both services. Keep it that way.
 
 ## Content Security Policy
 
-- `npm run build` ends with `scripts/add-csp.mjs`, which adds a `script-src` policy to every page: our own files, Cloudflare's analytics host and that page's inline scripts by hash. Never add `'unsafe-inline'` to `script-src`.
+- `npm run build` ends with `scripts/add-csp.mjs`, which adds a `script-src` policy to every page: our own files, the two analytics hosts and that page's inline scripts by hash. Never add `'unsafe-inline'` to `script-src`.
 - Every other directive is in `public/_headers`.

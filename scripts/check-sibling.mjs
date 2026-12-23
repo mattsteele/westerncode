@@ -15,6 +15,7 @@ const SAME_FILES = [
 	"playwright.config.ts",
 	"prettier.config.mjs",
 	"tsconfig.json",
+	"scripts/add-csp.mjs",
 	"scripts/check-placeholders.mjs",
 	"scripts/check-tokens.mjs",
 	"scripts/lib/open-built-page.mjs",
@@ -22,6 +23,7 @@ const SAME_FILES = [
 	"src/components/button-link.tsx",
 	"src/components/container.tsx",
 	"src/components/external-arrow.tsx",
+	"src/components/google-analytics.tsx",
 	"src/components/icon-button.tsx",
 	"src/components/icon.tsx",
 	"src/components/ladder-step.tsx",
@@ -29,6 +31,7 @@ const SAME_FILES = [
 	"src/components/skip-link.tsx",
 	"src/components/text-link.tsx",
 	"src/components/theme-toggle.tsx",
+	"src/lib/live.ts",
 	"src/lib/theme.ts",
 	"src/lib/version.ts",
 ];

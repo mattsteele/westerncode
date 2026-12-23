@@ -6,7 +6,11 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const OUTPUT_DIR = "dist";
-const SCRIPT_SOURCES = ["'self'", "https://static.cloudflareinsights.com"];
+const SCRIPT_SOURCES = [
+	"'self'",
+	"https://www.googletagmanager.com",
+	"https://static.cloudflareinsights.com",
+];
 const CHARSET = /<meta charset="utf-8"\s*\/?>/i;
 const INLINE_SCRIPT = /<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/gi;
 
