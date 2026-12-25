@@ -8,6 +8,7 @@ const SIBLING = process.env.SIBLING_DIR ?? "../mattsteele";
 
 /** Files copied as they are. */
 const SAME_FILES = [
+	".claude/hooks/check-before-commit.mjs",
 	".github/workflows/update.yml",
 	".nvmrc",
 	"eslint.config.mjs",

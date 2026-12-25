@@ -6,6 +6,7 @@ Western Code is Matt Steele's small web studio. Version 2 rebuilds it as a one-p
 
 - mattsteele.dev (`../mattsteele`) is the source of truth for the shared design system: type, spacing, radius, motion, the slate ramp, focus rules, components and the North Star.
 - Western Code mirrors that system and never changes it here first. Change it in mattsteele.dev, then mirror it here in the same session.
+- `npm run check:sibling` fails here when a mirrored part differs. mattsteele.dev runs this same check from its side and only warns, since its change comes first.
 - Cousins, not twins: Western Code has its own accent (steel blue and navy, from the logo) and its own content. It is also where new ideas are tried first (North Star rule 5).
 
 ## Before you change anything
