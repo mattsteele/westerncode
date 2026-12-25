@@ -43,4 +43,4 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 
 ## Icons
 
-- Every icon is in `src/lib/icons.ts`, with the same rules as mattsteele.dev. Show one with `<Icon name="moon" />`.
+- Every icon is in `src/lib/icons.ts`, with the same rules as mattsteele.dev. Show one with `<Icon name="moon" />`. `tests/icons.spec.ts` checks the grid and padding.
