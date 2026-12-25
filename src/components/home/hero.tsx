@@ -6,8 +6,8 @@ import { EMAIL } from "@/lib/site";
 export function Hero() {
 	return (
 		<section>
-			<Container className="grid animate-fade-up items-center gap-10 pt-12 pb-14 md:grid-cols-3 md:gap-16 md:pt-28 md:pb-16">
-				<div className="flex flex-col gap-5 md:col-span-2 md:gap-8">
+			<Container className="grid animate-fade-up items-center gap-10 pt-12 pb-14 md:grid-cols-3 md:gap-16 md:pt-28 md:pb-16 lg:grid-cols-4">
+				<div className="flex flex-col gap-5 md:col-span-2 md:gap-8 lg:col-span-3">
 					<p className="font-mono text-caption text-accent-text md:text-label">
 						~/westerncode
 					</p>
