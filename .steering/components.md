@@ -41,6 +41,10 @@ Shared components are mirrored from mattsteele.dev (`src/components/`). Change t
 - The favicon (`public/favicon/`) is the W in white on a steel tile, with the rising slash in navy. Steel stays visible in dark browser tabs, where navy disappeared. mattsteele.dev's rose tile is its cousin. `icon.svg` is the source; the PNGs and `favicon.ico` are made from it. The Apple icon is a full square, because iOS rounds the corners itself.
 - The share image is `src/assets/share.png`: the mark, the name, the headline and the four ladder steps, in the dark theme. `npm run share:image` makes it again from the built site's fonts and colors, so run `npm run build` first. mattsteele.dev's share image is its cousin.
 
+## Page titles and sharing
+
+- Every page sets its `metadata` with `pageMetadata()` (`src/lib/metadata.ts`): a description of 50 to 160 characters taken from the page's own copy, and its address. A new page also goes in `src/app/sitemap.ts`. `tests/seo.spec.ts` checks every page for both.
+
 ## Icons
 
 - Every icon is in `src/lib/icons.ts`, with the same rules as mattsteele.dev. Show one with `<Icon name="moon" />`. `tests/icons.spec.ts` checks the grid and padding.
